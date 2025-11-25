@@ -15,9 +15,6 @@ The dataset contains columns such as (example):
 - `smoker` – whether the person smokes  
 - `region` – residential region  
 - `charges` – medical insurance cost (target variable)
-
-> ⚠️ If you are using a Kaggle/other dataset, you can add the link here later.
-
 ---
 
 ## 🧠 What I did in this project
